@@ -1,0 +1,448 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!doctype html>\
+<html lang="en">\
+<head>\
+  <meta charset="utf-8" />\
+  <meta name="viewport" content="width=device-width, initial-scale=1" />\
+  <title>LeadFlow Booking | AI Lead Response & Booking for Med Spas</title>\
+  <meta name="description" content="We help Chicago med spas respond instantly to new leads, follow up automatically, and book more appointments." />\
+  <style>\
+    :root\{\
+      --bg:#0b1220;\
+      --card:#0f1b33;\
+      --text:#eaf0ff;\
+      --muted:#b8c4e6;\
+      --accent:#7aa7ff;\
+      --accent2:#5cf1c7;\
+      --border: rgba(255,255,255,.12);\
+      --shadow: 0 20px 60px rgba(0,0,0,.35);\
+      --radius: 18px;\
+      --max: 1080px;\
+      --pad: 22px;\
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";\
+    \}\
+    *\{box-sizing:border-box\}\
+    body\{\
+      margin:0;\
+      font-family:var(--font);\
+      color:var(--text);\
+      background:\
+        radial-gradient(1200px 500px at 15% 10%, rgba(122,167,255,.20), transparent 60%),\
+        radial-gradient(900px 450px at 85% 15%, rgba(92,241,199,.14), transparent 60%),\
+        radial-gradient(900px 550px at 50% 110%, rgba(122,167,255,.10), transparent 60%),\
+        var(--bg);\
+      line-height:1.55;\
+    \}\
+    a\{color:var(--text); text-decoration:none\}\
+    .wrap\{max-width:var(--max); margin:0 auto; padding:28px var(--pad)\}\
+    header\{\
+      display:flex; align-items:center; justify-content:space-between;\
+      gap:16px;\
+      padding:10px 0 24px;\
+    \}\
+    .brand\{\
+      display:flex; align-items:center; gap:12px;\
+      font-weight:800; letter-spacing:.2px;\
+    \}\
+    .logo\{\
+      width:38px; height:38px; border-radius:12px;\
+      background: linear-gradient(135deg, rgba(122,167,255,.95), rgba(92,241,199,.95));\
+      box-shadow: 0 12px 30px rgba(122,167,255,.18);\
+    \}\
+    nav\{display:flex; gap:18px; flex-wrap:wrap; justify-content:flex-end\}\
+    nav a\{color:var(--muted); font-weight:600; font-size:14px\}\
+    nav a:hover\{color:var(--text)\}\
+    .btn\{\
+      display:inline-flex; align-items:center; justify-content:center;\
+      gap:10px;\
+      padding:12px 16px;\
+      border-radius:14px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.06);\
+      color:var(--text);\
+      font-weight:700;\
+      box-shadow: 0 10px 30px rgba(0,0,0,.18);\
+    \}\
+    .btn:hover\{background: rgba(255,255,255,.10)\}\
+    .btn.primary\{\
+      border:0;\
+      background: linear-gradient(135deg, rgba(122,167,255,.95), rgba(92,241,199,.90));\
+      color:#051022;\
+    \}\
+    .hero\{\
+      display:grid;\
+      grid-template-columns: 1.1fr .9fr;\
+      gap:22px;\
+      align-items:stretch;\
+      padding:10px 0 24px;\
+    \}\
+    .card\{\
+      background: rgba(15,27,51,.78);\
+      border:1px solid var(--border);\
+      border-radius: var(--radius);\
+      box-shadow: var(--shadow);\
+      padding:22px;\
+      backdrop-filter: blur(10px);\
+    \}\
+    h1\{margin:0 0 10px; font-size:40px; line-height:1.08\}\
+    .sub\{color:var(--muted); font-size:16px; margin:0 0 18px\}\
+    .pillrow\{display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 18px\}\
+    .pill\{\
+      font-size:13px; color:var(--muted);\
+      padding:8px 10px;\
+      border-radius:999px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.05);\
+    \}\
+    .ctaRow\{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px\}\
+    .grid3\{\
+      display:grid;\
+      grid-template-columns: repeat(3, 1fr);\
+      gap:14px;\
+      margin-top:14px;\
+    \}\
+    .mini\{\
+      padding:14px;\
+      border-radius:16px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.04);\
+    \}\
+    .mini h3\{margin:0 0 6px; font-size:15px\}\
+    .mini p\{margin:0; color:var(--muted); font-size:13px\}\
+    .right h2\{margin:0 0 10px; font-size:18px\}\
+    .right p\{margin:0 0 12px; color:var(--muted)\}\
+    .list\{margin:0; padding-left:18px; color:var(--muted)\}\
+    .list li\{margin:8px 0\}\
+    section\{padding:10px 0\}\
+    .sectionTitle\{display:flex; align-items:baseline; justify-content:space-between; gap:12px\}\
+    .sectionTitle h2\{margin:0; font-size:22px\}\
+    .sectionTitle span\{color:var(--muted); font-size:14px\}\
+    .two\{\
+      display:grid;\
+      grid-template-columns: 1fr 1fr;\
+      gap:14px;\
+      margin-top:14px;\
+    \}\
+    .pricing\{\
+      display:grid;\
+      grid-template-columns: 1fr 1fr 1fr;\
+      gap:14px;\
+      margin-top:14px;\
+    \}\
+    .price\{\
+      padding:18px;\
+      border-radius:18px;\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.04);\
+    \}\
+    .price h3\{margin:0 0 6px\}\
+    .tag\{display:inline-block; margin:8px 0 10px; font-size:12px; color:#051022; font-weight:800;\
+      background: linear-gradient(135deg, rgba(122,167,255,.95), rgba(92,241,199,.90));\
+      padding:6px 10px; border-radius:999px;\
+    \}\
+    .amount\{font-size:30px; font-weight:900; margin:6px 0\}\
+    .muted\{color:var(--muted)\}\
+    .faq details\{\
+      border:1px solid var(--border);\
+      background: rgba(255,255,255,.04);\
+      border-radius:16px;\
+      padding:12px 14px;\
+    \}\
+    .faq summary\{cursor:pointer; font-weight:800\}\
+    .faq p\{margin:10px 0 0; color:var(--muted)\}\
+    .footer\{\
+      margin-top:18px;\
+      padding-top:18px;\
+      border-top:1px solid var(--border);\
+      display:flex;\
+      justify-content:space-between;\
+      gap:14px;\
+      flex-wrap:wrap;\
+      color:var(--muted);\
+      font-size:13px;\
+    \}\
+    .contactBox input, .contactBox textarea\{\
+      width:100%;\
+      padding:12px 12px;\
+      border-radius:14px;\
+      border:1px solid var(--border);\
+      background: rgba(0,0,0,.12);\
+      color:var(--text);\
+      font-size:14px;\
+      outline:none;\
+    \}\
+    .contactBox textarea\{min-height:110px; resize:vertical\}\
+    .contactBox label\{display:block; font-size:13px; color:var(--muted); margin:10px 0 6px\}\
+    .note\{font-size:12px; color:var(--muted); margin-top:10px\}\
+    @media (max-width: 900px)\{\
+      .hero\{grid-template-columns: 1fr\}\
+      .grid3\{grid-template-columns:1fr\}\
+      .two\{grid-template-columns:1fr\}\
+      .pricing\{grid-template-columns:1fr\}\
+      h1\{font-size:34px\}\
+    \}\
+  </style>\
+</head>\
+\
+<body>\
+  <div class="wrap">\
+    <header>\
+      <div class="brand">\
+        <div class="logo" aria-hidden="true"></div>\
+        <div>\
+          LeadFlow Booking<br/>\
+          <span style="color:var(--muted); font-weight:700; font-size:12px">Chicago Med Spa Lead Automation</span>\
+        </div>\
+      </div>\
+      <nav>\
+        <a href="#how">How it works</a>\
+        <a href="#pricing">Pricing</a>\
+        <a href="#faq">FAQ</a>\
+        <a class="btn" href="#contact">Contact</a>\
+      </nav>\
+    </header>\
+\
+    <div class="hero">\
+      <div class="card">\
+        <h1>Instant lead response + automated follow-ups that book more med spa appointments.</h1>\
+        <p class="sub">\
+          We help Chicago med spas respond to new inquiries in under a minute, answer common questions, and guide clients to scheduling \'97\
+          even after hours or when staff is busy.\
+        </p>\
+\
+        <div class="pillrow">\
+          <div class="pill">Website leads</div>\
+          <div class="pill">Facebook / Instagram leads</div>\
+          <div class="pill">SMS follow-ups</div>\
+          <div class="pill">Booking integration</div>\
+        </div>\
+\
+        <div class="ctaRow">\
+          <a class="btn primary" href="#contact">Request a quick call</a>\
+          <a class="btn" href="#pricing">View pricing</a>\
+        </div>\
+\
+        <div class="grid3">\
+          <div class="mini">\
+            <h3>Faster replies</h3>\
+            <p>Instant responses so leads don\'92t go cold.</p>\
+          </div>\
+          <div class="mini">\
+            <h3>Missed-lead recovery</h3>\
+            <p>Automatic follow-ups to re-engage quiet leads.</p>\
+          </div>\
+          <div class="mini">\
+            <h3>More bookings</h3>\
+            <p>Guides qualified leads into your calendar.</p>\
+          </div>\
+        </div>\
+      </div>\
+\
+      <div class="card right">\
+        <h2>What we set up</h2>\
+        <p>A done-for-you lead response and booking workflow tailored to your services and brand voice.</p>\
+        <ul class="list">\
+          <li>Instant replies to new inquiries (SMS + email; optional social lead routing)</li>\
+          <li>Service-specific Q&A (Botox, fillers, laser, facials, etc.)</li>\
+          <li>Lead qualification prompts (new vs. returning, timing, service interest)</li>\
+          <li>Booking handoff to your scheduling link or calendar workflow</li>\
+          <li>Automated follow-ups (1 hour / 24 hours / 3 days)</li>\
+          <li>Monthly performance reporting and light optimizations</li>\
+        </ul>\
+        <p class="note">\
+          *We provide marketing and automation services only. We do not provide medical advice or medical services.\
+        </p>\
+      </div>\
+    </div>\
+\
+    <section id="how">\
+      <div class="sectionTitle">\
+        <h2>How it works</h2>\
+        <span>Launch in ~2\'963 business days after onboarding</span>\
+      </div>\
+      <div class="two">\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">1) Onboarding</h3>\
+          <p class="muted" style="margin:0;">\
+            We collect your services, hours, booking link, and preferred tone. We confirm when to hand off to staff.\
+          </p>\
+        </div>\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">2) Setup + customization</h3>\
+          <p class="muted" style="margin:0;">\
+            We build your lead workflow, write your message scripts, connect booking, and test end-to-end.\
+          </p>\
+        </div>\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">3) Go live</h3>\
+          <p class="muted" style="margin:0;">\
+            Leads receive instant responses. Follow-ups run automatically. Staff gets notified for complex questions.\
+          </p>\
+        </div>\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">4) Monthly support</h3>\
+          <p class="muted" style="margin:0;">\
+            Monitoring, minor tweaks, and a monthly report showing leads handled and bookings influenced.\
+          </p>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <section id="pricing">\
+      <div class="sectionTitle">\
+        <h2>Pricing</h2>\
+        <span>Transparent, month-to-month</span>\
+      </div>\
+\
+      <div class="pricing">\
+        <div class="price">\
+          <h3>Setup</h3>\
+          <div class="muted">One-time</div>\
+          <div class="amount">$750</div>\
+          <div class="muted">Build + customize + launch</div>\
+          <ul class="list">\
+            <li>Workflow configuration</li>\
+            <li>Service scripts + tone</li>\
+            <li>Booking integration</li>\
+            <li>Testing + go-live support</li>\
+          </ul>\
+        </div>\
+\
+        <div class="price" style="border-color: rgba(92,241,199,.35);">\
+          <h3>Monthly Service</h3>\
+          <div class="tag">Most common</div>\
+          <div class="amount">$1,000<span style="font-size:14px; font-weight:800">/mo</span></div>\
+          <div class="muted">Ongoing operation + reporting</div>\
+          <ul class="list">\
+            <li>Automation monitoring</li>\
+            <li>Follow-ups + lead routing</li>\
+            <li>Minor optimizations</li>\
+            <li>Monthly performance report</li>\
+          </ul>\
+        </div>\
+\
+        <div class="price">\
+          <h3>First-client special</h3>\
+          <div class="muted">Limited</div>\
+          <div class="amount">$500</div>\
+          <div class="muted">Setup (first client only)</div>\
+          <ul class="list">\
+            <li>Same setup deliverables</li>\
+            <li>Launch in 2\'963 business days</li>\
+            <li>Then standard monthly service</li>\
+          </ul>\
+        </div>\
+      </div>\
+\
+      <p class="note">\
+        *No revenue guarantees. Results depend on lead volume, pricing, staff availability, and offer fit.\
+      </p>\
+    </section>\
+\
+    <section id="faq">\
+      <div class="sectionTitle">\
+        <h2>FAQ</h2>\
+        <span>Common questions</span>\
+      </div>\
+\
+      <div class="two faq">\
+        <details>\
+          <summary>Does this replace my receptionist?</summary>\
+          <p>No \'97 it supports staff by handling instant replies, FAQs, and follow-ups so your team focuses on booked clients and higher-value conversations.</p>\
+        </details>\
+        <details>\
+          <summary>Will messages feel robotic?</summary>\
+          <p>No. We customize tone and scripts to match your brand. Complex or sensitive topics are routed to staff.</p>\
+        </details>\
+        <details>\
+          <summary>What platforms can it respond to?</summary>\
+          <p>Typically SMS + email, and we can integrate lead sources like website forms and ad leads depending on your setup.</p>\
+        </details>\
+        <details>\
+          <summary>Can I cancel?</summary>\
+          <p>Yes. Monthly service is month-to-month with 14 days\'92 notice.</p>\
+        </details>\
+      </div>\
+    </section>\
+\
+    <section id="contact">\
+      <div class="sectionTitle">\
+        <h2>Contact</h2>\
+        <span>Get a quick walkthrough</span>\
+      </div>\
+\
+      <div class="two">\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">Request a quick call</h3>\
+          <p class="muted" style="margin:0 0 14px;">\
+            Share your contact details and we\'92ll reply within 1 business day.\
+          </p>\
+\
+          <!-- This form uses mailto (simple). Replace the email below with yours. -->\
+          <form class="contactBox" action="mailto:YOUR_EMAIL_HERE@example.com" method="post" enctype="text/plain">\
+            <label for="name">Name</label>\
+            <input id="name" name="Name" placeholder="Your name" required />\
+\
+            <label for="biz">Business name</label>\
+            <input id="biz" name="Business" placeholder="Med spa name" required />\
+\
+            <label for="email">Email</label>\
+            <input id="email" name="Email" type="email" placeholder="you@company.com" required />\
+\
+            <label for="msg">Message</label>\
+            <textarea id="msg" name="Message" placeholder="What services do you want more bookings for? (Botox, filler, laser, etc.)"></textarea>\
+\
+            <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">\
+              <button class="btn primary" type="submit">Send</button>\
+              <a class="btn" href="mailto:YOUR_EMAIL_HERE@example.com">Email directly</a>\
+            </div>\
+\
+            <p class="note">Replace <b>YOUR_EMAIL_HERE@example.com</b> with your email before publishing.</p>\
+          </form>\
+        </div>\
+\
+        <div class="card">\
+          <h3 style="margin:0 0 8px;">Business details</h3>\
+          <p class="muted" style="margin:0 0 10px;">\
+            LeadFlow Booking provides marketing and automation services for appointment-based businesses.\
+          </p>\
+          <p class="muted" style="margin:0 0 10px;">\
+            <b>Service area:</b> Chicago, IL and surrounding suburbs\
+          </p>\
+          <p class="muted" style="margin:0 0 10px;">\
+            <b>Support:</b> YOUR_EMAIL_HERE@example.com\
+          </p>\
+\
+          <h3 style="margin:18px 0 8px;">Policies</h3>\
+          <p class="muted" style="margin:0 0 8px;">\
+            <b>Refunds:</b> Setup fees are non-refundable once work has started. Monthly service is billed in advance and can be canceled with 14 days\'92 notice.\
+          </p>\
+          <p class="muted" style="margin:0;">\
+            <b>Privacy:</b> We only use lead information to deliver the service. We do not sell client data.\
+          </p>\
+        </div>\
+      </div>\
+    </section>\
+\
+    <div class="footer">\
+      <div>\'a9 <span id="y"></span> LeadFlow Booking. All rights reserved.</div>\
+      <div>\
+        <a href="#pricing">Pricing</a> \'95\
+        <a href="#contact">Contact</a> \'95\
+        <a href="#faq">FAQ</a>\
+      </div>\
+    </div>\
+  </div>\
+\
+  <script>\
+    document.getElementById("y").textContent = new Date().getFullYear();\
+  </script>\
+</body>\
+</html>\
+}
